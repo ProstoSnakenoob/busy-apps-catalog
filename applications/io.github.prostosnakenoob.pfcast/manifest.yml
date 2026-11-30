@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/ProstoSnakenoob/pipeline-forecast.git
-    commit_sha: 1dc2c3fe14204a129e0be97d79771a071aa5a513
+    commit_sha: ea9e70245183bb5cf7afcca730b7c8333033a089
 category: dev-monitoring
 short_description: CI health as weather - Jenkins and GitHub Actions status, live stage bar, last builds and fail alerts.
 description: |-
@@ -17,6 +17,16 @@ description: |-
   - **Back screen** dashboard: health, trend of recent builds, build duration bars, author and branch.
 
   Works with **Jenkins** (URL, job, user and API token) and **GitHub Actions** (repository, optional workflow and branch; a token is needed only for private repositories). Several jobs or repositories can be listed and switched with a long press. A demo mode shows every screen without any server.
+
+  ## LED
+
+  The side LED works only while the **LED alerts** setting is on (it is on by default; switch it off in the app settings to keep the LED dark):
+
+  - **blue** while a build is running (**amber** if a stage is unstable so far, **red** if a stage has already failed);
+  - **red** when the last build failed, until you dismiss the alert with Start or OK;
+  - **green** during the "FIXED!" flash when a failed build turns green;
+  - **blue, then green** while a passing build that finished between two checks is replayed;
+  - off otherwise.
 
   ## Setup
 
